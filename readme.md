@@ -1,49 +1,42 @@
-# OpsFlow: AI Invoice Review for Aurelia Trust
-
-A UI/UX case study for an AI-assisted invoice review tool at a fictional bank. The AI reads each invoice and a finance manager steps in only when the AI is unsure.
-
-🔗 **Figma prototype:** [https://www.figma.com/proto/U21yhySBDT0Vu2kn7S4ch3/Untitled?node-id=14-27&viewport=215%2C92%2C0.08&t=hT00eHNGZCuVlGt2-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=14%3A27&page-id=13%3A2]
-
-> Aurelia Trust is a fictional bank made for this project. Photos are free-to-use placeholders.
-
-## Problem
-Finance teams spend hours checking invoices by hand. Most are fine, but a few have errors that are easy to miss.
-
-## Goal
-Help managers spend their time only on risky invoices, and make it clear when the AI is unsure.
-
-## Process
-1. **Wireframes:** gray layouts for the queue, the review screen, and the error state
-2. **UI design:** a purple and gold theme in night and day modes
-3. **Design system:** colors, text styles, buttons, cards, and status pills
-4. **Prototype:** a clickable flow in Figma
-5. **Working app:** a coded version with real editing and approving
-
 ## Screens
 
 ### Wireframes
-![Triage wireframe](screenshots/wf1.png)
-![Review wireframe](screenshots/wf2.png)
-![Error wireframe](screenshots/wf3.png)
+![Triage wireframe](uiux1/wf1.png)
+![Review wireframe](uiux1/wf2.png)
+![Error wireframe](uiux1/wf3.png)
 
 ### Triage queue
-![Triage night](screenshots/Triage-Night.png)
-![Triage day](screenshots/Triage-day.png)
+![Triage night](uiux1/Triage-Night.png)
+![Triage day](uiux1/Triage-day.png)
+
+### Triage after approval
+![Triage approved](uiux1/Triage-approved.png)
+![Triage approved v2](uiux1/Triage-approved2.png)
 
 ### AI review (split screen)
-![AI review](screenshots/Ai-review.png)
+![AI review](uiux1/Ai-review.png)
+
+### Edit mode
+![Edit mode](uiux1/edit-mode.png)
 
 ### Low-confidence error state
-![Low confidence](screenshots/low-confidence.png)
+![Low confidence](uiux1/low-confidence.png)
+![Edit mode blurry](uiux1/edit-mode-blurry.png)
+
+### Re-upload flow
+![Re-uploaded](uiux1/re-uploaded.png)
+
+### Saved
+![Saved](uiux1/Saved.png)
 
 ### Design system
-![Design system](screenshots/design-system.png)
+![Design system](uiux1/design-system.png)
 
 ## Key Design Decisions
-- **Confidence bars and pills:** managers see at a glance which invoices need attention (green, orange, red).
-- **One gold button per screen:** Approve is always the clear main action.
-- **Error state designed on purpose:** a blurry receipt shows a warning, and the user can re-upload or enter the fields manually.
-- **Night and day modes:** a dark default with a light version for bright offices.
+- *Confidence bars and pills:* managers see at a glance which invoices need attention (green, orange, red).
+- *One gold button per screen:* Approve is always the clear main action.
+- *Error state designed on purpose:* a blurry receipt shows a warning, and the user can re-upload or enter the fields manually.
+- *Night and day modes:* a dark default with a light version for bright offices.
 
 ## Challenges and Fixes
 - Hidden text behind shapes, fixed by correcting layer order
@@ -54,7 +47,7 @@ Help managers spend their time only on risky invoices, and make it clear when th
 Wireframing before styling, building a color system, designing for AI uncertainty, prototyping flows, and turning a design into working code.
 
 ## Tools
-Figma · HTML, CSS, JavaScript
+Figma 
 
 ## Author
 [Ankit Nishad] · [LINKEDIN OR BEHANCE LINK]

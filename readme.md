@@ -1,36 +1,37 @@
 ## Screens
 
+## Screens
+
 ### Wireframes
-![Triage wireframe](uiux1/wf1.png)
-![Review wireframe](uiux1/wf2.png)
-![Error wireframe](uiux1/wf3.png)
+![Triage wireframe](wf1.png)
+![Review wireframe](wf2.png)
+![Error wireframe](wf3.png)
 
 ### Triage queue
-![Triage night](uiux1/Triage-Night.png)
-![Triage day](uiux1/Triage-day.png)
+![Triage night](Triage-Night.png)
+![Triage day](Triage-day.png)
 
 ### Triage after approval
-![Triage approved](uiux1/Triage-approved.png)
-![Triage approved v2](uiux1/Triage-approved2.png)
+![Triage approved](Triage-approved.png)
 
 ### AI review (split screen)
-![AI review](uiux1/Ai-review.png)
+![AI review](Ai-review.png)
 
 ### Edit mode
-![Edit mode](uiux1/edit-mode.png)
+![Edit mode](edit-mode.png)
 
 ### Low-confidence error state
-![Low confidence](uiux1/low-confidence.png)
-![Edit mode blurry](uiux1/edit-mode-blurry.png)
+![Edit mode blurry](edit-mode-blurry.png)
+![Re-upload prompt](reupload.png)
 
 ### Re-upload flow
-![Re-uploaded](uiux1/re-uploaded.png)
+![Re-uploaded](re-uploaded.png)
 
 ### Saved
-![Saved](uiux1/Saved.png)
+![Saved](Saved.png)
 
 ### Design system
-![Design system](uiux1/design-system.png)
+![Design system](design-system.png)
 
 ## Key Design Decisions
 - *Confidence bars and pills:* managers see at a glance which invoices need attention (green, orange, red).

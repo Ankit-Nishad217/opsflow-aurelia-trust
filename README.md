@@ -27,11 +27,11 @@ Help managers spend their time only on risky invoices, and make it clear when th
 ![Error wireframe](screenshots/wf3.png)
 
 ### Triage queue
-![Triage night](screenshots/triage-night.png)
-![Triage day](screenshots/triage-day.png)
+![Triage night](screenshots/Triage-Night.png)
+![Triage day](screenshots/Triage-day.png)
 
 ### AI review (split screen)
-![AI review](screenshots/ai-review.png)
+![AI review](screenshots/Ai-review.png)
 
 ### Low-confidence error state
 ![Low confidence](screenshots/low-confidence.png)

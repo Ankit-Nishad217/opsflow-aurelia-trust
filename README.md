@@ -3,7 +3,6 @@
 A UI/UX case study for an AI-assisted invoice review tool at a fictional bank. The AI reads each invoice and a finance manager steps in only when the AI is unsure.
 
 🔗 **Figma prototype:** [https://www.figma.com/proto/U21yhySBDT0Vu2kn7S4ch3/Untitled?node-id=14-27&viewport=215%2C92%2C0.08&t=hT00eHNGZCuVlGt2-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=14%3A27&page-id=13%3A2]
-🔗 **Live working app:** https://claude.ai/artifact/GiDyPanXaPxuGf3DA5KQJ9
 
 > Aurelia Trust is a fictional bank made for this project. Photos are free-to-use placeholders.
 

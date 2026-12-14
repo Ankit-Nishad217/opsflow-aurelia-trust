@@ -1,5 +1,24 @@
-## Screens
 
+OpsFlow: AI Invoice Review for Aurelia Trust
+
+A UI/UX case study for an AI-assisted invoice review tool at a fictional bank. The AI reads each invoice and a finance manager steps in only when the AI is unsure.
+
+🔗 **Figma prototype:** [PASTE FIGMA LINK]
+
+> Aurelia Trust is a fictional bank made for this project. Photos are free-to-use placeholders.
+
+## Problem
+Finance teams spend hours checking invoices by hand. Most are fine, but a few have errors that are easy to miss.
+
+## Goal
+Help managers spend their time only on risky invoices, and make it clear when the AI is unsure.
+
+## Process
+1. **Wireframes:** gray layouts for the queue, the review screen, and the error state
+2. **UI design:** a purple and gold theme in night and day modes
+3. **Design system:** colors, text styles, buttons, cards, and status pills
+4. **Prototype:** a clickable flow in Figma
+5. **Working app:** a coded version with real editing and approving
 ## Screens
 
 ### Wireframes
